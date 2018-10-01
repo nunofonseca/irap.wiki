@@ -1,4 +1,5 @@
 ## News about iRAP.
+* 01/10/2018 - Release 1.0.0. Several fixes and changes related tp the single-cell analysis. Upgraded multiple external software packages (e.g., htseq, salmon, featurecounts, fastq_utils, star, ...).
 * 13/03/2018 - Release 1.0.0a. New major (alpha) release. New: support for single-cell RNA-seq (smart-seq2, drop-seq, 10X, ...).  Several fixes and performance improvements in iRAP's code, update of 3rd party tools (e.g., mappers, quantification tools). iRAP  now follows semantic versioning (https://semver.org/).
 * 09/01/2018 - Release 0.8.5p8 DESeq and DESeq2: support quantification matrices with floats.
 * 27/11/2017 - Release 0.8.5p7 Fix issue #36. Changed install script: OSA aligner is no longer installed by default (it may still be installed with the -x option available in irap_install.sh ) .
