@@ -6,5 +6,10 @@
 
 [http://www.docker.com/ Docker] files with iRAP for different Linux distributions (Ubuntu, Fedora, AWS) are available [https://github.com/nunofonseca/irap/tree/master/docker here]. Docker images of iRAP are available in [https://hub.docker.com/u/nunofonseca/ DockerHub].
 
+A wrapper script (irap_docker) to run iRAP in a docker container is available in the scripts folder. The usage is the same as irap (or irap_sc) with the difference that a docker image id needs to be provided.
+ IRAP_DOCKER_IMAGE=<image id> irap_docker [irap params]
+
 Information about iRAP's docker wrapper for [http://pancancer.info/ PanCancer] project is available [https://github.com/nunofonseca/irap/tree/master/pcawg/README.txt here]. 
+
+
 
