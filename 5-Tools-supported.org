@@ -33,8 +33,8 @@ irap_install.sh -s change_to_path_to_irap_source_folder -x mapsplice
 | Cufflinks 2 (do  not assemble novel transcripts/-G)| cufflinks2_nd |
 | Cufflinks 2 (try to find novel transcripts/-g)| cufflinks2 | 
 | FluxCapacitor | flux_cap |
-| HT-Seq (intersection non-empty mode) | htseq2 |
-| HT-Seq (union mode) | htseq1 |
+| HTSeq (intersection non-empty mode) | htseq2 |
+| HTSeq (union mode) | htseq1 |
 | Kallisto| kallisto | 
 | NURD| nurd |
 | RSEM (only works with STAR aligner) | rsem |
